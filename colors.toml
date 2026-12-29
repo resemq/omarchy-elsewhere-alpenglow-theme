@@ -1,0 +1,36 @@
+# Alpenglow
+# Last light on the ridge over near-black: rose leads, periwinkle follows.
+mode = "dark"
+
+accent = "#ff8fab"
+selection = "#4a2d38"
+muted = "#8b8991"
+
+background = "#161618"
+dark_background = "#101012"
+darker_background = "#0a0a0b"
+lighter_background = "#1d1d20"
+
+foreground = "#eeedf0"
+dark_foreground = "#a3a1a8"
+light_foreground = "#d5d3d9"
+bright_foreground = "#ffffff"
+
+red = "#ff5d52"
+yellow = "#ffc38f"
+orange = "#ff9e78"
+green = "#a5d3a0"
+cyan = "#76d3e6"
+blue = "#a3b0f5"
+magenta = "#cfa0ff"
+brown = "#b08d7c"
+
+bright_red = "#ff8b95"
+bright_yellow = "#ffd5b0"
+bright_green = "#a0e8b5"
+bright_cyan = "#9be2f0"
+bright_blue = "#b3b0f5"
+bright_magenta = "#dfbdff"
+
+hyprland_active_border = "rgba(ff8fabff) rgba(ff7a5cff) 45deg"
+hyprland_inactive_border = "rgba(ffffff1f)"
